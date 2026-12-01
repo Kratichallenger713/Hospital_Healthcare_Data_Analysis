@@ -140,7 +140,6 @@ Hospital-Healthcare-Data-Analysis/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-└── .gitignore
 ```
 
 
