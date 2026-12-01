@@ -155,4 +155,11 @@ Hospital-Healthcare-Data-Analysis/
 
 ## Author
 
-Add your name, contact details, and project links here if you want to personalize this section.
+## Author
+Kratika Bathav
+
+## Project
+Hospital Healthcare Data Analysis
+
+## Tools & Technologies
+Python | Jupyter Notebook | Power BI | Pandas
